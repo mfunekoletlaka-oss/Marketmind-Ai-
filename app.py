@@ -15,6 +15,7 @@ POLY_GAMMA = "https://gamma-api.polymarket.com"
 POLY_DATA = "https://data-api.polymarket.com"
 KALSHI = "https://api.elections.kalshi.com/trade-api/v2"
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+try:
     GEMINI_KEY = st.secrets.get("GEMINI_API_KEY", os.getenv("GEMINI_API_KEY", ""))
 except Exception:
     GEMINI_KEY = os.getenv("GEMINI_API_KEY", "")
